@@ -1,6 +1,18 @@
 ### Olivier J. Manzoni
 
-Neuroscientist at **INMED** (INSERM, Aix-Marseille University, Marseille), co-leading the **Chavis–Manzoni lab**. We study synaptic plasticity, the endocannabinoid system and the long-term effects of developmental exposure to cannabinoids on brain circuits and behaviour.
+Neuroscientist at **INMED** (INSERM, Aix-Marseille University, Marseille), co-leading the **Chavis–Manzoni lab**.
+
+We study how synapses adapt and how this goes wrong in neurodevelopmental and psychiatric conditions:
+
+- **Endocannabinoid signalling and synaptic plasticity**: mGlu5–endocannabinoid LTD and LTP in the prefrontal cortex, nucleus accumbens, insular cortex and amygdala.
+- **Cannabinoids and the developing brain**: prenatal, perinatal and adolescent exposure to THC, synthetic cannabinoids and cannabidiol (CBD), and their lasting effects on circuits and behaviour.
+- **Sex differences**: sex-specific developmental trajectories of synapses, plasticity and behaviour, from early life to adulthood.
+- **Models of neurodevelopmental disorders**: Fragile X syndrome (*Fmr1*), Down syndrome (Ts65Dn, *Dyrk1a*) and autism (valproate), with an emphasis on rescuing synaptic and behavioural deficits.
+- **Stress, anxiety and addiction**: synaptic markers of vulnerability to social stress and to cocaine addiction-like behaviour.
+
+Methods: slice electrophysiology (field and patch-clamp), longitudinal behaviour from pups to adults (ultrasonic vocalizations, maternal behaviour, Live Mouse Tracker) and open-source analysis tools.
+
+📚 [Publications on PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Manzoni+OJ%5BAuthor%5D&sort=date) · [ORCID 0000-0002-5579-6208](https://orcid.org/0000-0002-5579-6208)
 
 #### Open-source tools from the lab
 
