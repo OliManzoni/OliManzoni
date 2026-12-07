@@ -1,6 +1,6 @@
 ### Olivier J. Manzoni
 
-Neuroscientist at **INMED** (INSERM, Aix-Marseille University, Marseille), co-leading the **Chavis–Manzoni lab**.
+Research Director (DR1) at **INSERM**, **INMED** (Aix-Marseille University, Marseille). With Pascale Chavis, I co-lead the team [**Sex differences in developmental vulnerability to neuropsychiatric diseases**](https://www.inmed.fr/en/en-physiopathologie-de-la-plasticite-synaptique) (Chavis–Manzoni lab).
 
 We study how synapses adapt and how this goes wrong in neurodevelopmental and psychiatric conditions:
 
